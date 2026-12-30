@@ -1,0 +1,5 @@
+Role,Hours,Access,Tested,AwayFrom,AwayTo
+Security manager,Office,yes,2026-02-10,2026-12-24,2027-01-03
+IT manager,Office,yes,,,
+On-call engineer,Always,no,,,
+Legal counsel,Office,no,,,

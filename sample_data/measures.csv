@@ -1,0 +1,12 @@
+Ref,Measure,Status,Owner,Proof,ProofDate,ValidDays
+a,Risk analysis and security policy,In force,Security manager,Risk register,2026-03-18,365
+b,Incident handling,In force,Security manager,Incident procedure and table exercise,2025-06-12,365
+c,Backups and restore test,In force,IT manager,Restore test of the ERP,2026-10-21,180
+c,Crisis plan,In force,General manager,,,365
+d,Security of key suppliers,Started,Purchasing,,,365
+e,Patching and vulnerabilities,In force,IT manager,Monthly patch report,2026-12-15,31
+f,Yearly check that the measures work,,,,,365
+g,Awareness training,In force,People team,Course records,2026-05-29,365
+h,Encryption of laptops and backups,In force,,Intune compliance report,2026-12-14,90
+i,Access review,In force,IT manager,Quarterly access review,2026-07-03,90
+j,MFA for remote access and administrators,In force,IT manager,Conditional Access export,2026-12-14,90
